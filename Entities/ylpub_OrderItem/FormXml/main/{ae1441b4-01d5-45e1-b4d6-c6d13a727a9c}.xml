@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{ae1441b4-01d5-45e1-b4d6-c6d13a727a9c}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{bcc45ed8-3123-486a-8783-aab7919f80b6}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{9466d2d8-fdc4-4b15-a45a-5bcd85eb357b}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{fa0eccc4-c197-481e-b4f6-f14da51e137b}">
+                        <labels>
+                          <label description="Order Item Name" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_orderitemname" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ylpub_orderitemname" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4b5650c2-56c5-4f30-a1e2-63dac18e53d3}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e807bc5d-f6e3-49cc-9e85-f60a4b8ea07d}">
+                        <labels>
+                          <label description="Order" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_order" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ylpub_order" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{dded6ca4-bf80-40e7-b354-76a3027e551a}">
+                        <labels>
+                          <label description="Product" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_product" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ylpub_product" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6d3abad4-94d1-4394-84ad-757637ce43b2}">
+                        <labels>
+                          <label description="Quantity" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_quantity" classid="{c6d124ca-7eda-4a60-aea9-7fb8d318b68f}" datafieldname="ylpub_quantity" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fab8c9fe-8bad-4470-964a-0ee45dc815b4}">
+                        <labels>
+                          <label description="Unit Price" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_unitprice" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="ylpub_unitprice" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ba285c13-8a72-45b4-90d6-3ede932511bd}">
+                        <labels>
+                          <label description="Line Total" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_linetotal" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="ylpub_linetotal" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

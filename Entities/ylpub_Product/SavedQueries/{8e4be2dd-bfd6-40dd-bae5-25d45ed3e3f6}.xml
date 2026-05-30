@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{8e4be2dd-bfd6-40dd-bae5-25d45ed3e3f6}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ylpub_productname" select="1" icon="1" preview="1">
+        <row name="result" id="ylpub_productid">
+          <cell name="ylpub_productname" width="300" />
+          <cell name="ylpub_sku" width="150" />
+          <cell name="ylpub_description" width="150" />
+          <cell name="ylpub_unitprice" width="150" />
+          <cell name="ylpub_stockquantity" width="150" />
+          <cell name="ylpub_category" width="150" />
+          <cell name="ylpub_status" width="150" />
+          <cell name="ylpub_imageurl" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ylpub_product">
+          <attribute name="ylpub_productid" />
+          <attribute name="ylpub_productname" />
+          <attribute name="createdon" />
+          <order attribute="ylpub_productname" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ylpub_sku" />
+          <attribute name="ylpub_description" />
+          <attribute name="ylpub_unitprice" />
+          <attribute name="ylpub_stockquantity" />
+          <attribute name="ylpub_category" />
+          <attribute name="ylpub_status" />
+          <attribute name="ylpub_imageurl" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Products" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

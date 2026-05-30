@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{31519bf1-3abc-4a60-9a23-86bd9630a31b}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ylpub_name" select="1" icon="1" preview="1">
+        <row name="result" id="ylpub_customerid">
+          <cell name="ylpub_name" width="300" />
+          <cell name="ylpub_email" width="150" />
+          <cell name="ylpub_phone" width="150" />
+          <cell name="ylpub_companyname" width="150" />
+          <cell name="ylpub_streetaddress" width="150" />
+          <cell name="ylpub_city" width="150" />
+          <cell name="ylpub_state" width="150" />
+          <cell name="ylpub_country" width="150" />
+          <cell name="ylpub_postalcode" width="150" />
+          <cell name="ylpub_emailsubscriptionstatus" width="150" />
+          <cell name="ylpub_notes" width="150" />
+          <cell name="ylpub_createddate" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ylpub_customer">
+          <attribute name="ylpub_customerid" />
+          <attribute name="ylpub_name" />
+          <attribute name="createdon" />
+          <order attribute="ylpub_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ylpub_email" />
+          <attribute name="ylpub_phone" />
+          <attribute name="ylpub_companyname" />
+          <attribute name="ylpub_streetaddress" />
+          <attribute name="ylpub_city" />
+          <attribute name="ylpub_state" />
+          <attribute name="ylpub_country" />
+          <attribute name="ylpub_postalcode" />
+          <attribute name="ylpub_emailsubscriptionstatus" />
+          <attribute name="ylpub_notes" />
+          <attribute name="ylpub_createddate" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Customers" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

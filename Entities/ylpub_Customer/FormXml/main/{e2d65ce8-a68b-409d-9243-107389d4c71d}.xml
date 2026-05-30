@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{e2d65ce8-a68b-409d-9243-107389d4c71d}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{736e319c-ee71-4981-88f2-f7ff1510e461}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{b57fc08b-632e-413d-8a2f-b66661de3cf4}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{0c32aff1-a544-4f5c-9cf1-1a50bfb7a0e1}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ylpub_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6cf9c2c3-222a-46e2-950f-23e6513de354}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{71858708-cef0-460e-bcb9-abe0f1ae0b18}">
+                        <labels>
+                          <label description="Email" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_email" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ylpub_email" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1739a25b-3ab0-4047-ad83-28176ebd3faf}">
+                        <labels>
+                          <label description="Phone" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_phone" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ylpub_phone" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d1ea5346-9edc-4eac-950f-c95a9c72839a}">
+                        <labels>
+                          <label description="Company Name" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_companyname" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ylpub_companyname" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2ab2377d-3b37-426f-97c0-8f6e0794c6cf}">
+                        <labels>
+                          <label description="Street Address" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_streetaddress" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ylpub_streetaddress" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{491df439-da23-469b-80ec-4bf2d2dcfb22}">
+                        <labels>
+                          <label description="City" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_city" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ylpub_city" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7d3df7be-c986-43e5-9228-f77f37b0e70c}">
+                        <labels>
+                          <label description="State" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_state" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ylpub_state" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7aaec823-b5d5-4452-bbdc-1e77b227842c}">
+                        <labels>
+                          <label description="Country" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_country" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ylpub_country" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{accf0f2c-8093-4b02-b02c-86e335e50563}">
+                        <labels>
+                          <label description="Postal Code" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_postalcode" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ylpub_postalcode" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{18919dc5-e766-43bb-a1b0-4c439f7d04ce}">
+                        <labels>
+                          <label description="Email Subscription Status" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_emailsubscriptionstatus" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="ylpub_emailsubscriptionstatus" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ed5946ab-9f42-4f70-b7ce-310fed509d45}">
+                        <labels>
+                          <label description="Notes" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_notes" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="ylpub_notes" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a52f03d6-df0c-40fb-a5b0-ab6e2e757de3}">
+                        <labels>
+                          <label description="Created Date" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_createddate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="ylpub_createddate" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

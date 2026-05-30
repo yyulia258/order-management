@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{31bc1092-0bbf-4399-9e93-69d4d6727fa2}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ylpub_invoicenumber" select="1" icon="1" preview="1">
+        <row name="result" id="ylpub_invoiceid">
+          <cell name="ylpub_invoicenumber" width="300" />
+          <cell name="ylpub_order" width="150" />
+          <cell name="ylpub_customer" width="150" />
+          <cell name="ylpub_invoicedate" width="150" />
+          <cell name="ylpub_duedate" width="150" />
+          <cell name="ylpub_status" width="150" />
+          <cell name="ylpub_subtotal" width="150" />
+          <cell name="ylpub_taxamount" width="150" />
+          <cell name="ylpub_totalamount" width="150" />
+          <cell name="ylpub_amountpaid" width="150" />
+          <cell name="ylpub_balancedue" width="150" />
+          <cell name="ylpub_notes" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ylpub_invoice">
+          <attribute name="ylpub_invoiceid" />
+          <attribute name="ylpub_invoicenumber" />
+          <attribute name="createdon" />
+          <order attribute="ylpub_invoicenumber" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ylpub_order" />
+          <attribute name="ylpub_customer" />
+          <attribute name="ylpub_invoicedate" />
+          <attribute name="ylpub_duedate" />
+          <attribute name="ylpub_status" />
+          <attribute name="ylpub_subtotal" />
+          <attribute name="ylpub_taxamount" />
+          <attribute name="ylpub_totalamount" />
+          <attribute name="ylpub_amountpaid" />
+          <attribute name="ylpub_balancedue" />
+          <attribute name="ylpub_notes" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Invoices" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

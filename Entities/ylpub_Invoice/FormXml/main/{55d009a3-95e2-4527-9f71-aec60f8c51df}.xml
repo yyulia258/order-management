@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{55d009a3-95e2-4527-9f71-aec60f8c51df}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{26bf0459-cc89-4467-989a-ac9009fa5798}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{89e268b9-d65c-4be0-a09e-da1d99c5d0f3}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{f61b2787-c78b-475f-87c4-c6e28d56ec61}">
+                        <labels>
+                          <label description="Invoice Number" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_invoicenumber" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ylpub_invoicenumber" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{060ef9bc-8f1f-401e-9283-66aef6776524}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{957b390d-80a1-474a-b1a1-9bba8db3b883}">
+                        <labels>
+                          <label description="Order" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_order" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ylpub_order" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{437bec5c-cfb5-4ff0-89af-6ab04c3a07c3}">
+                        <labels>
+                          <label description="Customer" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_customer" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ylpub_customer" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{529ec9bc-61aa-483a-8a39-779fa5800b85}">
+                        <labels>
+                          <label description="Invoice Date" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_invoicedate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="ylpub_invoicedate" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{9a0a1f99-d463-4e10-b974-55aafd024437}">
+                        <labels>
+                          <label description="Due Date" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_duedate" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="ylpub_duedate" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1ac28c7f-6979-4705-bb77-bda41b8bf40c}">
+                        <labels>
+                          <label description="Status" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_status" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="ylpub_status" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{dc65ef37-316f-4aad-bbb4-9bbdb16feb41}">
+                        <labels>
+                          <label description="Subtotal" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_subtotal" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="ylpub_subtotal" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3b4a49eb-364d-408e-bddf-f3a6991dfb94}">
+                        <labels>
+                          <label description="Tax Amount" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_taxamount" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="ylpub_taxamount" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b251429d-129b-44ca-ba81-87d377473b5e}">
+                        <labels>
+                          <label description="Total Amount" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_totalamount" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="ylpub_totalamount" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ac1e176c-873d-44d9-961b-32562ea234af}">
+                        <labels>
+                          <label description="Amount Paid" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_amountpaid" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="ylpub_amountpaid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4a950cc3-eca9-4368-a967-89b8a7141fed}">
+                        <labels>
+                          <label description="Balance Due" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_balancedue" classid="{533b9e00-756b-4312-95a0-dc888637ac78}" datafieldname="ylpub_balancedue" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{05fb637a-3c7f-4475-b228-52d7e266ac4e}">
+                        <labels>
+                          <label description="Notes" languagecode="1033" />
+                        </labels>
+                        <control id="ylpub_notes" classid="{e0dece4b-6fc8-4a8f-a065-082708572369}" datafieldname="ylpub_notes" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

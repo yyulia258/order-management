@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{a7c34b9a-eda7-40d9-b7e9-3d9cd7fbd2cd}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ylpub_orderitemname" select="1" icon="1" preview="1">
+        <row name="result" id="ylpub_orderitemid">
+          <cell name="ylpub_orderitemname" width="300" />
+          <cell name="ylpub_order" width="150" />
+          <cell name="ylpub_product" width="150" />
+          <cell name="ylpub_quantity" width="150" />
+          <cell name="ylpub_unitprice" width="150" />
+          <cell name="ylpub_linetotal" width="150" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ylpub_orderitem">
+          <attribute name="ylpub_orderitemid" />
+          <attribute name="ylpub_orderitemname" />
+          <attribute name="createdon" />
+          <order attribute="ylpub_orderitemname" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ylpub_order" />
+          <attribute name="ylpub_product" />
+          <attribute name="ylpub_quantity" />
+          <attribute name="ylpub_unitprice" />
+          <attribute name="ylpub_linetotal" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Order Items" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

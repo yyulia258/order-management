@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{a53b7fab-4f7f-4981-a8a2-a510b6a020a6}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ylpub_orderitemname" select="1" icon="1" preview="1">
+        <row name="result" id="ylpub_orderitemid">
+          <cell name="ylpub_orderitemname" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ylpub_orderitem">
+          <attribute name="ylpub_orderitemid" />
+          <attribute name="ylpub_orderitemname" />
+          <attribute name="createdon" />
+          <order attribute="ylpub_orderitemname" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive Order Items" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
